@@ -8,3 +8,7 @@ Linkit Smart Mini4WD手冊
 ![Imgur](http://i.imgur.com/pfLTgvK.png)
 
 圖1 拆電池蓋
+
+![Imgur](http://i.imgur.com/oUBwd4K.png)
+
+圖2 折完電池蓋後
