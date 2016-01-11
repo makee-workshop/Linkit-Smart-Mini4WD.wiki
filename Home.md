@@ -19,3 +19,16 @@ Linkit Smart Mini4WD手冊
 ![Imgur](http://i.imgur.com/OmhqUfO.png)
 
 圖3 電源開關處
+
+## 拆車殼
+
+將圖4 之紅框框處的元件往外側拉開，結果如圖5所示，最後在將車殼往上拉即可看到內裝，如圖6 所示。
+
+![Imgur](http://i.imgur.com/fEZxgFF.png)
+
+圖4 車殼卡榫
+
+![Imgur](http://i.imgur.com/dN4Zsqa.png)
+
+圖5 拆下卡榫後
+
