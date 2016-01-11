@@ -6,3 +6,4 @@ Linkit Smart Mini4WD手冊
 所示，最後可拆除電池或拿下電池，當裝完電池後再將電池蓋裝上即可。
 
 ![Imgur](http://i.imgur.com/pfLTgvK.png)
+圖1 拆電池蓋
