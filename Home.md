@@ -32,3 +32,9 @@ Linkit Smart Mini4WD手冊
 
 圖5 拆下卡榫後
 
+![Imgur](http://i.imgur.com/sbfwjzd.png)
+
+圖6 將車殼往上開後即可看見內裝
+
+# iOS App 操作
+
