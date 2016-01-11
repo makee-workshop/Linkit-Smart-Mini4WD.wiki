@@ -58,8 +58,8 @@ Linkit Smart Mini4WD手冊
 圖10 啟動Mini4WD後在App上所出現的FPV影像
 
 ##相關資源
-GitHub: https://github.com/makee-workshop/Linkit-Smart-Mini4WD
-教學Blog: http://oranwind.org/un/
-Youtube (自動加減速影片): https://www.youtube.com/watch?v=HQ_UtapTDls
-Youtube(FPV影片):https://www.youtube.com/watch?v=2u6RsyXdW8Q
-FB: https://www.facebook.com/makee.io
+* GitHub: https://github.com/makee-workshop/Linkit-Smart-Mini4WD
+* 教學Blog: http://oranwind.org/un/
+* Youtube (自動加減速影片): https://www.youtube.com/watch?v=HQ_UtapTDls
+* Youtube(FPV影片):https://www.youtube.com/watch?v=2u6RsyXdW8Q
+* FB: https://www.facebook.com/makee.io
