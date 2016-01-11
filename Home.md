@@ -24,7 +24,7 @@ Linkit Smart Mini4WD手冊
 
 將圖4 之紅框框處的元件往外側拉開，結果如圖5所示，最後在將車殼往上拉即可看到內裝，如圖6 所示。
 
-![Imgur](http://i.imgur.com/fEZxgFF.png)
+![Imgur](http://i.imgur.com/NJlSvhv.png)
 
 圖4 車殼卡榫
 
