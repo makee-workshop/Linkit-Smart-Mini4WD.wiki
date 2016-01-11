@@ -41,7 +41,7 @@ Linkit Smart Mini4WD手冊
 第二步：點選桌面上的Makee.io App (如圖8 所示)，此時即開啟此App (如圖9 所示)。
 第三步：點擊畫面中Power On按鈕(如圖9 所示)，即可啟動Mini4WD並在 Makee.io App上可看到FPV影像 (如圖10 所示)；如要關閉Mini4WD，則點擊畫面中Power Off按鈕(如圖10 所示)。
 
-![Imgur](http://i.imgur.com/E41nT9h.png)
+![Imgur](http://i.imgur.com/thraCcc.png)
 
 圖7 設定網路
 
