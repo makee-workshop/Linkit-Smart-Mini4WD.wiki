@@ -1,6 +1,6 @@
 #安裝與拆解
 ##換電池
-將圖 1 拆電池蓋中的編號 1 往內側壓並把編號2往下推，即可打開電池蓋，結果如圖 2 折完電池蓋後
+將圖 1 拆電池蓋中的編號 1 往內側壓並把編號 2 往下推，即可打開電池蓋，結果如圖 2 折完電池蓋後
 所示，最後可拆除電池或拿下電池，當裝完電池後再將電池蓋裝上即可。
 
 ![Imgur](http://i.imgur.com/pfLTgvK.png)
@@ -53,7 +53,7 @@
 
 ![Imgur](http://i.imgur.com/z5wbNYu.png)
 
-圖 10 啟動Mini4WD後在App上所出現的FPV影像
+圖 10 啟動 Mini4WD 後在 App 上所出現的FPV影像
 
 ##相關資源
 * GitHub: https://github.com/makee-workshop/Linkit-Smart-Mini4WD
