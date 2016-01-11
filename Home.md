@@ -64,4 +64,4 @@ Linkit Smart Mini4WD手冊
 * Youtube(FPV影片):https://www.youtube.com/watch?v=2u6RsyXdW8Q
 * FB: https://www.facebook.com/makee.io
 
-![Imgur](http://i.imgur.com/l1nCUbT.png)
+![Imgur](http://i.imgur.com/l1nCUbT.png) ![Imgur](http://i.imgur.com/KdlR87D.png)
