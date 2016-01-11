@@ -28,7 +28,7 @@ Linkit Smart Mini4WD手冊
 
 圖4 車殼卡榫
 
-![Imgur](http://i.imgur.com/dN4Zsqa.png)
+![Imgur](http://i.imgur.com/vmMLIxT.png)
 
 圖5 拆下卡榫後
 
