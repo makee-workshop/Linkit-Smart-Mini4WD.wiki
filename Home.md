@@ -36,5 +36,5 @@ Linkit Smart Mini4WD手冊
 
 圖6 將車殼往上開後即可看見內裝
 
-# iOS App 操作
+## iOS App 操作
 
