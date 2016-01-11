@@ -36,7 +36,7 @@
 
 ## iOS App 操作
 * 第一步：將網路設定到 Linkit_Smart_7688_xxxx，如圖 7 所示。
-* 第二步：點選桌面上的 Makee.io App (如圖 8 所示)，此時即開啟此App (如圖 9 所示)。
+* 第二步：點選桌面上的 Makee.io App (如圖 8 所示)，此時即開啟此 App (如圖 9 所示)。
 * 第三步：點擊畫面中 Power On 按鈕(如圖 9 所示)，即可啟動 Mini4WD並在 Makee.io App 上可看到 FPV 影像 (如圖 10 所示)；如要關閉Mini4WD，則點擊畫面中 Power Off 按鈕(如圖 10 所示)。
 
 ![Imgur](http://i.imgur.com/thraCcc.png)
