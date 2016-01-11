@@ -1,4 +1,4 @@
-Linkit Smart Mini4WD手冊
+Linkit Smart Mini4WD 手冊
 
 #安裝與拆解
 ##換電池
