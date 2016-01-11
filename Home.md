@@ -16,7 +16,7 @@ Linkit Smart Mini4WD手冊
 ## 電源開關
 將圖3的中的紅色框框處往左開，則會開啟電源；而向右開，則為關閉電源。
 
-![Imgur](http://i.imgur.com/OmhqUfO.png)
+![Imgur](http://i.imgur.com/XcbCW92.png)
 
 圖3 電源開關處
 
